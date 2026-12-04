@@ -1685,49 +1685,52 @@ body.blood-moon-active #filmGrain {
 .sanctum-layer {
   justify-content: flex-end;
   align-items: center;
-  padding-bottom: clamp(52px, 9vh, 104px) !important;
+  padding-bottom: clamp(34px, 5.5vh, 64px) !important;
   text-align: center;
 }
 .sanctum-flank {
-  max-width: 880px;
+  max-width: 920px;
   display: flex;
   flex-direction: column;
   align-items: center;
+  gap: 8px;
 }
 .sanctum-flank .chapter-eyebrow {
-  margin-bottom: 14px;
+  margin-bottom: 2px;
   justify-content: center;
-  background: rgba(3, 5, 8, 0.78);
-  padding: 7px 14px;
+  background: rgba(3, 5, 8, 0.84);
+  padding: 5px 12px;
   border-radius: 3px;
 }
 .sanctum-heading {
-  font-size: clamp(28px, 4.4vw, 66px) !important;
-  margin-bottom: 12px !important;
+  font-size: clamp(22px, 3.0vw, 42px) !important;
+  margin-bottom: 2px !important;
   letter-spacing: 0.02em;
-  text-shadow: 0 2px 34px rgba(0, 0, 0, 0.92), 0 1px 6px rgba(0, 0, 0, 0.9);
+  text-shadow: 0 2px 34px rgba(0, 0, 0, 0.95), 0 1px 6px rgba(0, 0, 0, 0.95);
 }
 .sanctum-flank .editorial-sub {
-  max-width: 600px;
+  max-width: 640px;
   margin: 0 auto;
   text-align: center;
+  font-size: 13px;
+  line-height: 1.45;
   color: #ffffff;
-  text-shadow: 0 2px 18px rgba(0, 0, 0, 0.98), 0 0 8px rgba(0, 0, 0, 0.9);
+  text-shadow: 0 2px 18px rgba(0, 0, 0, 0.98);
   background: rgba(3, 5, 8, 0.88);
-  padding: 14px 22px;
+  padding: 9px 18px;
   border-radius: 4px;
   border: 1px solid rgba(212, 175, 55, 0.18);
-  box-shadow: 0 14px 45px rgba(0, 0, 0, 0.65);
+  box-shadow: 0 10px 32px rgba(0, 0, 0, 0.65);
   font-weight: 500;
 }
 .sanctum-flank .contact-links {
   justify-content: center;
-  margin-top: 24px;
-  background: rgba(3, 5, 8, 0.82);
-  padding: 12px 18px;
+  margin-top: 6px;
+  background: rgba(3, 5, 8, 0.86);
+  padding: 9px 16px;
   border-radius: 4px;
-  border: 1px solid rgba(212, 175, 55, 0.14);
-  box-shadow: 0 14px 45px rgba(0, 0, 0, 0.6);
+  border: 1px solid rgba(212, 175, 55, 0.18);
+  box-shadow: 0 10px 32px rgba(0, 0, 0, 0.65);
 }
 @media (max-width: 700px) {
   .sanctum-flank .contact-links {
@@ -2932,12 +2935,12 @@ ${modalCss}
 <div id="rail" role="navigation" aria-label="Portfolio section navigation">
   <button type="button" class="rail-btn on" onclick="jumpTo(0)" aria-label="Section 00: Home"><span class="rail-label"><span class="rail-num">00</span> HOME <span class="rail-kanji">INTRO</span></span><span class="rail-dot"></span></button>
   <button type="button" class="rail-btn" onclick="jumpTo(1)" aria-label="Section 01: About"><span class="rail-label"><span class="rail-num">01</span> ABOUT <span class="rail-kanji">PROFILE</span></span><span class="rail-dot"></span></button>
-  <button type="button" class="rail-btn" onclick="jumpTo(2)" aria-label="Chapter 02: VI3ION"><span class="rail-label"><span class="rail-num">02</span> VI3ION <span class="rail-kanji">AI VISION</span></span><span class="rail-dot"></span></button>
-  <button type="button" class="rail-btn" onclick="jumpTo(3)" aria-label="Chapter 03: manim-ts"><span class="rail-label"><span class="rail-num">03</span> MANIM-TS <span class="rail-kanji">ANIMATION</span></span><span class="rail-dot"></span></button>
-  <button type="button" class="rail-btn" onclick="jumpTo(4)" aria-label="Chapter 04: Duel Deck"><span class="rail-label"><span class="rail-num">04</span> DUEL DECK <span class="rail-kanji">GAME</span></span><span class="rail-dot"></span></button>
-  <button type="button" class="rail-btn" onclick="jumpTo(5)" aria-label="Chapter 05: Desktop Buddy"><span class="rail-label"><span class="rail-num">05</span> DESKTOP BUDDY <span class="rail-kanji">DESKTOP</span></span><span class="rail-dot"></span></button>
-  <button type="button" class="rail-btn" onclick="jumpTo(6)" aria-label="Chapter 06: Greate Engine"><span class="rail-label"><span class="rail-num">06</span> GREATE ENGINE <span class="rail-kanji">ENGINE</span></span><span class="rail-dot"></span></button>
-  <button type="button" class="rail-btn" onclick="jumpTo(7)" aria-label="Chapter 07: Personal Cloud"><span class="rail-label"><span class="rail-num">07</span> PERSONAL CLOUD <span class="rail-kanji">CLOUD</span></span><span class="rail-dot"></span></button>
+    <button type="button" class="rail-btn" onclick="jumpTo(2)" aria-label="Chapter 02: Pluto"><span class="rail-label"><span class="rail-num">02</span> PLUTO <span class="rail-kanji">AI DEBUGGER</span></span><span class="rail-dot"></span></button>
+  <button type="button" class="rail-btn" onclick="jumpTo(3)" aria-label="Chapter 03: VI3ION"><span class="rail-label"><span class="rail-num">03</span> VI3ION <span class="rail-kanji">AI VISION</span></span><span class="rail-dot"></span></button>
+  <button type="button" class="rail-btn" onclick="jumpTo(4)" aria-label="Chapter 04: iGradeify"><span class="rail-label"><span class="rail-num">04</span> IGRADEIFY <span class="rail-kanji">EDUCATION</span></span><span class="rail-dot"></span></button>
+  <button type="button" class="rail-btn" onclick="jumpTo(5)" aria-label="Chapter 05: manim-ts"><span class="rail-label"><span class="rail-num">05</span> MANIM-TS <span class="rail-kanji">ANIMATION</span></span><span class="rail-dot"></span></button>
+  <button type="button" class="rail-btn" onclick="jumpTo(6)" aria-label="Chapter 06: Dual Deck"><span class="rail-label"><span class="rail-num">06</span> DUAL DECK <span class="rail-kanji">GAME</span></span><span class="rail-dot"></span></button>
+  <button type="button" class="rail-btn" onclick="jumpTo(7)" aria-label="Chapter 07: Desktop Buddy"><span class="rail-label"><span class="rail-num">07</span> DESKTOP BUDDY <span class="rail-kanji">DESKTOP</span></span><span class="rail-dot"></span></button>
   <button type="button" class="rail-btn" onclick="jumpTo(8)" aria-label="Section 08: Process"><span class="rail-label"><span class="rail-num">08</span> PROCESS <span class="rail-kanji">METHOD</span></span><span class="rail-dot"></span></button>
   <button type="button" class="rail-btn" onclick="jumpTo(9)" aria-label="Section 09: Contact"><span class="rail-label"><span class="rail-num">09</span> CONTACT <span class="rail-kanji">SAY HELLO</span></span><span class="rail-dot"></span></button>
 </div>
@@ -2990,7 +2993,6 @@ ${modalCss}
     <div class="personal-intro">
       <span class="mini-label">WHO I AM</span>
       <p>I'm Subadeepan. I build tools from scratch — AI vision systems, animation engines, games, and cloud software. Six shipped systems so far, with packages published on PyPI and npm.</p>
-      <p class="intro-focus">Currently looking for <span class="placeholder-inline">[ADD: ROLES / COLLABORATIONS YOU'RE OPEN TO]</span></p>
     </div>
     <div class="maker-grid">
       <div class="maker-col">
@@ -3025,7 +3027,7 @@ ${modalCss}
     </div>
   </section>
 
-  <!-- Stage 2: ARTIFACT 01 — iGradeify -->
+  <!-- Stage 2: ARTIFACT 01 — Pluto -->
   <section class="scene-layer flank-right" id="sec2">
     <div class="fg" data-fg="sec2" aria-hidden="true">
       <span class="fg-el fg-stones" data-fg-in="left">
@@ -3038,7 +3040,62 @@ ${modalCss}
     <div class="work-flank">
       <div class="chapter-eyebrow">
         <span class="dot"></span>
-        <span>SELECTED WORK // 01 OF 06</span>
+        <span>SELECTED WORK // 01 OF 06 · IN DEVELOPMENT</span>
+        <span class="rule"></span>
+        <span class="kanji-marker">AI DEBUGGER</span>
+      </div>
+      <h2 class="monumental-heading">PLUTO</h2>
+      <p class="editorial-sub">Evidence-driven autonomous debugging agent and Windows desktop workspace — featuring a living architecture map, deterministic browser replay, VI3ION pixel inspection, and pluto-mcp.</p>
+      <div class="work-specs">
+        <span>IN DEVELOPMENT</span>
+        <span>PROJECT MAP</span>
+        <span>PLUTO-MCP</span>
+        <span>TAURI + RUST</span>
+      </div>
+      <div class="learned-note">
+        <span class="learned-label">WHAT I LEARNED</span>
+        <p>Designing honest evidence pipelines where reproduction, repair, and stop reasons are strictly separated so an agent never fakes a pass.</p>
+      </div>
+      <div class="decision-note">
+        <span class="mini-label">STATUS</span>
+        <p>In active development — coming soon on GitHub.</p>
+      </div>
+      <button type="button" class="dossier-btn" onclick="openModal(0)">
+        <span>CLICK TO EXPLORE</span>
+        <span class="plus">[ + ]</span>
+      </button>
+    </div>
+    <div class="project-showcase-plate" onclick="openModal(0)" data-cursor aria-label="Click to explore Pluto">
+      <div class="plate-fr">
+        <img class="plate-img" src="shots/pluto_home.png" alt="Pluto Autonomous Debugging Agent Workspace" loading="lazy">
+        <span class="card-ar"><svg viewBox="0 0 14 14" fill="none"><path d="M3 11 11 3M5 3h6v6" stroke="#dfe7e0" stroke-width="1.3"/></svg></span>
+        <i class="glow glow--flame" style="--gx:75%; --gy:32%; --gr:22%; --gt:4.2s; --gt2:6.8s; --gc1:rgba(255,142,60,0.55); --gc2:rgba(224,35,28,0.25)"></i>
+        <div class="plate-overlay">
+          <div class="plate-tag"><span class="jp">IN DEV</span><b>PLUTO</b></div>
+          <span class="plate-pill">CLICK TO EXPLORE [ + ]</span>
+        </div>
+      </div>
+      <div class="plate-meta">
+        <span>01 / 06 — AUTONOMOUS DEBUGGING AGENT // IN DEV</span>
+        <span class="plate-view-hint">CLICK TO EXPLORE ↗</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stage 3: ARTIFACT 02 — VI3ION -->
+  <section class="scene-layer flank-left" id="sec3">
+    <div class="fg" data-fg="sec3" aria-hidden="true">
+      <span class="fg-el fg-pine" data-fg-in="left">
+        <img crossorigin="anonymous" src="secret-pathways-assets/foreground/png/pine-tree.webp" alt="" width="1024" height="1438" loading="lazy" decoding="async">
+      </span>
+      <span class="fg-el fg-leaves fg-el--sway" data-fg-in="right">
+        <img crossorigin="anonymous" src="secret-pathways-assets/foreground/png/maple-leaves.webp" alt="" width="1536" height="1024" loading="lazy" decoding="async">
+      </span>
+    </div>
+    <div class="work-flank">
+      <div class="chapter-eyebrow">
+        <span class="dot"></span>
+        <span>SELECTED WORK // 02 OF 06</span>
         <span class="rule"></span>
         <span class="kanji-marker">AI VISION</span>
       </div>
@@ -3058,196 +3115,31 @@ ${modalCss}
         <span class="mini-label">DECISION</span>
         <p>Keep every image on the machine — no cloud, no API keys.</p>
       </div>
-      <button type="button" class="dossier-btn" onclick="openModal(0)">
-        <span>EXPLORE DOSSIER</span>
+      <button type="button" class="dossier-btn" onclick="openModal(1)">
+        <span>CLICK TO EXPLORE</span>
         <span class="plus">[ + ]</span>
       </button>
     </div>
-    <div class="project-showcase-plate" onclick="openModal(0)" data-cursor aria-label="Explore VI3ION Dossier">
+    <div class="project-showcase-plate" onclick="openModal(1)" data-cursor aria-label="Click to explore VI3ION">
       <div class="plate-fr">
         <img class="plate-img" src="shots/vi3ion_viewer_ui.png" alt="VI3ION Visual Showcase" loading="lazy">
         <span class="card-ar"><svg viewBox="0 0 14 14" fill="none"><path d="M3 11 11 3M5 3h6v6" stroke="#dfe7e0" stroke-width="1.3"/></svg></span>
         <i class="glow glow--flame" style="--gx:75%; --gy:32%; --gr:22%; --gt:4.2s; --gt2:6.8s; --gc1:rgba(255,142,60,0.55); --gc2:rgba(224,35,28,0.25)"></i>
         <div class="plate-overlay">
           <div class="plate-tag"><span class="jp">AI VISION</span><b>VI3ION</b></div>
-          <span class="plate-pill">EXPLORE DOSSIER [ + ]</span>
+          <span class="plate-pill">CLICK TO EXPLORE [ + ]</span>
         </div>
       </div>
       <div class="plate-meta">
-        <span>01 / 06 — EYES FOR AI AGENTS // MCP</span>
-        <span class="plate-view-hint">OPEN DOSSIER ↗</span>
+        <span>02 / 06 — EYES FOR AI AGENTS // MCP</span>
+        <span class="plate-view-hint">CLICK TO EXPLORE ↗</span>
       </div>
     </div>
   </section>
 
-  <!-- Stage 3: ARTIFACT 02 — manim-ts -->
-  <section class="scene-layer flank-left" id="sec3">
-    <div class="fg" data-fg="sec3" aria-hidden="true">
-      <span class="fg-el fg-pine" data-fg-in="left">
-        <img crossorigin="anonymous" src="secret-pathways-assets/foreground/png/pine-tree.webp" alt="" width="1024" height="1438" loading="lazy" decoding="async">
-      </span>
-      <span class="fg-el fg-leaves fg-el--sway" data-fg-in="right">
-        <img crossorigin="anonymous" src="secret-pathways-assets/foreground/png/maple-leaves.webp" alt="" width="1536" height="1024" loading="lazy" decoding="async">
-      </span>
-    </div>
-    <div class="work-flank">
-      <div class="chapter-eyebrow">
-        <span class="dot"></span>
-        <span>SELECTED WORK // 02 OF 06</span>
-        <span class="rule"></span>
-        <span class="kanji-marker">ANIMATION</span>
-      </div>
-      <h2 class="monumental-heading">MANIM-TS</h2>
-      <p class="editorial-sub">Browser-native port of 3Blue1Brown's animation engine. 25+ geometric primitives, mathematical equation parsing, and zero-install client execution.</p>
-      <div class="work-specs">
-        <span>CANVAS 2D / WEBGL</span>
-        <span>MATH ANIMATION</span>
-        <span>VECTOR MORPHING</span>
-        <span>ZERO INSTALL</span>
-      </div>
-      <div class="learned-note">
-        <span class="learned-label">WHAT I LEARNED</span>
-        <p>Ported a Python animation package to TypeScript and added new features of my own — problem-solving across two languages.</p>
-      </div>
-      <div class="decision-note">
-        <span class="mini-label">DECISION</span>
-        <p>Move the engine into the browser so it runs with zero install.</p>
-      </div>
-      <button type="button" class="dossier-btn" onclick="openModal(1)">
-        <span>EXPLORE DOSSIER</span>
-        <span class="plus">[ + ]</span>
-      </button>
-    </div>
-    <div class="project-showcase-plate" onclick="openModal(1)" data-cursor aria-label="Explore Manim-TS Dossier">
-      <div class="plate-fr">
-        <img class="plate-img" src="shots/manim_hero.png" alt="Manim-TS Visual Showcase" loading="lazy">
-        <span class="card-ar"><svg viewBox="0 0 14 14" fill="none"><path d="M3 11 11 3M5 3h6v6" stroke="#dfe7e0" stroke-width="1.3"/></svg></span>
-        <i class="glow" style="--gx:28%; --gy:35%; --gr:20%; --gt:6.1s; --gt2:9.4s; --gc1:rgba(255,198,124,0.55); --gc2:rgba(226,118,40,0.25)"></i>
-        <div class="plate-overlay">
-          <div class="plate-tag"><span class="jp">ANIMATION</span><b>MANIM-TS</b></div>
-          <span class="plate-pill">EXPLORE DOSSIER [ + ]</span>
-        </div>
-      </div>
-      <div class="plate-meta">
-        <span>02 / 06 — MATH ANIMATION ENGINE</span>
-        <span class="plate-view-hint">OPEN DOSSIER ↗</span>
-      </div>
-    </div>
-  </section>
-
-  <!-- Stage 4: ARTIFACT 03 — Duel Deck -->
+  <!-- Stage 4: ARTIFACT 03 — iGradeify -->
   <section class="scene-layer flank-right" id="sec4">
     <div class="fg" data-fg="sec4" aria-hidden="true">
-      <span class="fg-el fg-sakura fg-el--sway" data-fg-in="left">
-        <img crossorigin="anonymous" src="secret-pathways-assets/foreground/png/sakura-branch.webp" alt="" width="1536" height="1024" loading="lazy" decoding="async">
-      </span>
-      <span class="fg-el fg-stones" data-fg-in="right">
-        <img crossorigin="anonymous" src="secret-pathways-assets/foreground/png/basalt-stones.webp" alt="" width="1536" height="996" loading="lazy" decoding="async">
-      </span>
-    </div>
-    <div class="work-flank">
-      <div class="chapter-eyebrow">
-        <span class="dot"></span>
-        <span>SELECTED WORK // 03 OF 06</span>
-        <span class="rule"></span>
-        <span class="kanji-marker">GAME</span>
-      </div>
-      <h2 class="monumental-heading">DUEL DECK</h2>
-      <p class="editorial-sub">Tactical card battler featuring dual-faced card transformations, light/dark lane rotations, and a strict zero-asset DOM animation runtime.</p>
-      <div class="work-specs">
-        <span>DUAL-SIDED DECK</span>
-        <span>3D CARD FLIP</span>
-        <span>MULTIPLAYER ARENA</span>
-        <span>ZERO ASSET</span>
-      </div>
-      <div class="learned-note">
-        <span class="learned-label">WHAT I LEARNED</span>
-        <p>Gave me real insight into backends and gameplay logic.</p>
-      </div>
-      <div class="decision-note">
-        <span class="mini-label">DECISION</span>
-        <p>Draw and animate everything in the DOM — no external assets.</p>
-      </div>
-      <button type="button" class="dossier-btn" onclick="openModal(2)">
-        <span>EXPLORE DOSSIER</span>
-        <span class="plus">[ + ]</span>
-      </button>
-    </div>
-    <div class="project-showcase-plate" onclick="openModal(2)" data-cursor aria-label="Explore Duel Deck Dossier">
-      <div class="plate-fr">
-        <img class="plate-img" src="shots/duel_home.png" alt="Duel Deck Visual Showcase" loading="lazy">
-        <span class="card-ar"><svg viewBox="0 0 14 14" fill="none"><path d="M3 11 11 3M5 3h6v6" stroke="#dfe7e0" stroke-width="1.3"/></svg></span>
-        <i class="glow glow--flame" style="--gx:70%; --gy:45%; --gr:22%; --gt:3.8s; --gt2:5.6s; --gc1:rgba(255,138,104,0.55); --gc2:rgba(208,54,36,0.25)"></i>
-        <div class="plate-overlay">
-          <div class="plate-tag"><span class="jp">GAME</span><b>DUEL DECK</b></div>
-          <span class="plate-pill">EXPLORE DOSSIER [ + ]</span>
-        </div>
-      </div>
-      <div class="plate-meta">
-        <span>03 / 06 — TACTICAL CARD BATTLER</span>
-        <span class="plate-view-hint">OPEN DOSSIER ↗</span>
-      </div>
-    </div>
-  </section>
-
-  <!-- Stage 5: ARTIFACT 04 — Desktop Buddy -->
-  <section class="scene-layer flank-left" id="sec5">
-    <div class="fg" data-fg="sec5" aria-hidden="true">
-      <span class="fg-el fg-wall" data-fg-in="right">
-        <img crossorigin="anonymous" src="secret-pathways-assets/foreground/png/temple-wall.webp" alt="" width="1536" height="884" loading="lazy" decoding="async">
-      </span>
-      <span class="fg-el fg-lantern" data-fg-in="right">
-        <img crossorigin="anonymous" src="secret-pathways-assets/foreground/png/stone-lantern.webp" alt="" width="1024" height="1499" loading="lazy" decoding="async">
-      </span>
-    </div>
-    <div class="work-flank">
-      <div class="chapter-eyebrow">
-        <span class="dot"></span>
-        <span>SELECTED WORK // 04 OF 06</span>
-        <span class="rule"></span>
-        <span class="kanji-marker">DESKTOP APP</span>
-      </div>
-      <h2 class="monumental-heading">DESKTOP BUDDY</h2>
-      <p class="editorial-sub">Autonomous desktop companion with visual screen perception, idle behavior trees, multi-emotion states, and transparent overlay rendering.</p>
-      <div class="work-specs">
-        <span>SCREEN VISION</span>
-        <span>5 LANGUAGES</span>
-        <span>TRANSPARENT HUD</span>
-        <span>100% OFFLINE</span>
-      </div>
-      <div class="learned-note">
-        <span class="learned-label">WHAT I LEARNED</span>
-        <p>Learned how AI models are trained — especially with datasets and voice.</p>
-      </div>
-      <div class="decision-note">
-        <span class="mini-label">DECISION</span>
-        <p>Keep it fully offline and private on the desktop.</p>
-      </div>
-      <button type="button" class="dossier-btn" onclick="openModal(3)">
-        <span>EXPLORE DOSSIER</span>
-        <span class="plus">[ + ]</span>
-      </button>
-    </div>
-    <div class="project-showcase-plate" onclick="openModal(3)" data-cursor aria-label="Explore Desktop Buddy Dossier">
-      <div class="plate-fr">
-        <img class="plate-img" src="shots/buddy_desktop.png" alt="Desktop Buddy Visual Showcase" loading="lazy">
-        <span class="card-ar"><svg viewBox="0 0 14 14" fill="none"><path d="M3 11 11 3M5 3h6v6" stroke="#dfe7e0" stroke-width="1.3"/></svg></span>
-        <i class="glow" style="--gx:32%; --gy:28%; --gr:20%; --gt:5.8s; --gt2:8.2s; --gc1:rgba(255,160,110,0.52); --gc2:rgba(215,60,35,0.22)"></i>
-        <div class="plate-overlay">
-          <div class="plate-tag"><span class="jp">DESKTOP APP</span><b>DESKTOP BUDDY</b></div>
-          <span class="plate-pill">EXPLORE DOSSIER [ + ]</span>
-        </div>
-      </div>
-      <div class="plate-meta">
-        <span>04 / 06 — AUTONOMOUS DESKTOP COMPANION</span>
-        <span class="plate-view-hint">OPEN DOSSIER ↗</span>
-      </div>
-    </div>
-  </section>
-
-  <!-- Stage 6: ARTIFACT 05 — Greate Engine -->
-  <section class="scene-layer flank-right" id="sec6">
-    <div class="fg" data-fg="sec6" aria-hidden="true">
       <span class="fg-el fg-hill" data-fg-in="left">
         <img crossorigin="anonymous" src="secret-pathways-assets/foreground/png/hill.webp" alt="" width="1774" height="887" loading="lazy" decoding="async">
       </span>
@@ -3258,7 +3150,7 @@ ${modalCss}
     <div class="work-flank">
       <div class="chapter-eyebrow">
         <span class="dot"></span>
-        <span>SELECTED WORK // 05 OF 06</span>
+        <span>SELECTED WORK // 03 OF 06</span>
         <span class="rule"></span>
         <span class="kanji-marker">EDUCATION</span>
       </div>
@@ -3278,36 +3170,146 @@ ${modalCss}
         <span class="mini-label">DECISION</span>
         <p>Put the whole CBSE study workflow into one workspace.</p>
       </div>
-      <button type="button" class="dossier-btn" onclick="openModal(4)">
-        <span>EXPLORE DOSSIER</span>
+      <button type="button" class="dossier-btn" onclick="openModal(2)">
+        <span>CLICK TO EXPLORE</span>
         <span class="plus">[ + ]</span>
       </button>
     </div>
-    <div class="project-showcase-plate" onclick="openModal(4)" data-cursor aria-label="Explore iGradeify Dossier">
+    <div class="project-showcase-plate" onclick="openModal(2)" data-cursor aria-label="Click to explore iGradeify">
       <div class="plate-fr">
         <img class="plate-img" src="shots/landing.png" alt="iGradeify Visual Showcase" loading="lazy">
         <span class="card-ar"><svg viewBox="0 0 14 14" fill="none"><path d="M3 11 11 3M5 3h6v6" stroke="#dfe7e0" stroke-width="1.3"/></svg></span>
         <i class="glow glow--flame" style="--gx:68%; --gy:38%; --gr:22%; --gt:4.4s; --gt2:7.1s; --gc1:rgba(255,142,60,0.55); --gc2:rgba(224,35,28,0.25)"></i>
         <div class="plate-overlay">
           <div class="plate-tag"><span class="jp">EDUCATION</span><b>IGRADEIFY</b></div>
-          <span class="plate-pill">EXPLORE DOSSIER [ + ]</span>
+          <span class="plate-pill">CLICK TO EXPLORE [ + ]</span>
         </div>
       </div>
       <div class="plate-meta">
-        <span>05 / 06 — BLUEPRINT &amp; STUDY ROOMS</span>
-        <span class="plate-view-hint">OPEN DOSSIER ↗</span>
+        <span>03 / 06 — BLUEPRINT &amp; STUDY ROOMS</span>
+        <span class="plate-view-hint">CLICK TO EXPLORE ↗</span>
       </div>
     </div>
   </section>
 
-  <!-- Stage 7: ARTIFACT 06 — Personal Cloud -->
+  <!-- Stage 5: ARTIFACT 04 — manim-ts -->
+  <section class="scene-layer flank-left" id="sec5">
+    <div class="fg" data-fg="sec5" aria-hidden="true">
+      <span class="fg-el fg-pine" data-fg-in="left">
+        <img crossorigin="anonymous" src="secret-pathways-assets/foreground/png/pine-tree.webp" alt="" width="1024" height="1438" loading="lazy" decoding="async">
+      </span>
+      <span class="fg-el fg-leaves fg-el--sway" data-fg-in="right">
+        <img crossorigin="anonymous" src="secret-pathways-assets/foreground/png/maple-leaves.webp" alt="" width="1536" height="1024" loading="lazy" decoding="async">
+      </span>
+    </div>
+    <div class="work-flank">
+      <div class="chapter-eyebrow">
+        <span class="dot"></span>
+        <span>SELECTED WORK // 04 OF 06</span>
+        <span class="rule"></span>
+        <span class="kanji-marker">ANIMATION</span>
+      </div>
+      <h2 class="monumental-heading">MANIM-TS</h2>
+      <p class="editorial-sub">Browser-native port of 3Blue1Brown's animation engine. 25+ geometric primitives, mathematical equation parsing, and zero-install client execution.</p>
+      <div class="work-specs">
+        <span>CANVAS 2D / WEBGL</span>
+        <span>MATH ANIMATION</span>
+        <span>VECTOR MORPHING</span>
+        <span>ZERO INSTALL</span>
+      </div>
+      <div class="learned-note">
+        <span class="learned-label">WHAT I LEARNED</span>
+        <p>Ported a Python animation package to TypeScript and added new features of my own — problem-solving across two languages.</p>
+      </div>
+      <div class="decision-note">
+        <span class="mini-label">DECISION</span>
+        <p>Move the engine into the browser so it runs with zero install.</p>
+      </div>
+      <button type="button" class="dossier-btn" onclick="openModal(3)">
+        <span>CLICK TO EXPLORE</span>
+        <span class="plus">[ + ]</span>
+      </button>
+    </div>
+    <div class="project-showcase-plate" onclick="openModal(3)" data-cursor aria-label="Click to explore Manim-TS">
+      <div class="plate-fr">
+        <img class="plate-img" src="shots/manim_hero.png" alt="Manim-TS Visual Showcase" loading="lazy">
+        <span class="card-ar"><svg viewBox="0 0 14 14" fill="none"><path d="M3 11 11 3M5 3h6v6" stroke="#dfe7e0" stroke-width="1.3"/></svg></span>
+        <i class="glow glow--flame" style="--gx:28%; --gy:35%; --gr:20%; --gt:6.1s; --gt2:9.4s; --gc1:rgba(255,198,124,0.55); --gc2:rgba(226,118,40,0.25)"></i>
+        <div class="plate-overlay">
+          <div class="plate-tag"><span class="jp">ANIMATION</span><b>MANIM-TS</b></div>
+          <span class="plate-pill">CLICK TO EXPLORE [ + ]</span>
+        </div>
+      </div>
+      <div class="plate-meta">
+        <span>04 / 06 — MATH ANIMATION ENGINE</span>
+        <span class="plate-view-hint">CLICK TO EXPLORE ↗</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stage 6: ARTIFACT 05 — Dual Deck -->
+  <section class="scene-layer flank-right" id="sec6">
+    <div class="fg" data-fg="sec6" aria-hidden="true">
+      <span class="fg-el fg-sakura fg-el--sway" data-fg-in="left">
+        <img crossorigin="anonymous" src="secret-pathways-assets/foreground/png/sakura-branch.webp" alt="" width="1536" height="1024" loading="lazy" decoding="async">
+      </span>
+      <span class="fg-el fg-stones" data-fg-in="right">
+        <img crossorigin="anonymous" src="secret-pathways-assets/foreground/png/basalt-stones.webp" alt="" width="1536" height="996" loading="lazy" decoding="async">
+      </span>
+    </div>
+    <div class="work-flank">
+      <div class="chapter-eyebrow">
+        <span class="dot"></span>
+        <span>SELECTED WORK // 05 OF 06</span>
+        <span class="rule"></span>
+        <span class="kanji-marker">GAME</span>
+      </div>
+      <h2 class="monumental-heading">DUAL DECK</h2>
+      <p class="editorial-sub">Tactical card battler featuring dual-faced card transformations, light/dark lane rotations, and a strict zero-asset DOM animation runtime.</p>
+      <div class="work-specs">
+        <span>DUAL-SIDED DECK</span>
+        <span>3D CARD FLIP</span>
+        <span>MULTIPLAYER ARENA</span>
+        <span>ZERO ASSET</span>
+      </div>
+      <div class="learned-note">
+        <span class="learned-label">WHAT I LEARNED</span>
+        <p>Gave me real insight into backends and gameplay logic.</p>
+      </div>
+      <div class="decision-note">
+        <span class="mini-label">DECISION</span>
+        <p>Draw and animate everything in the DOM — no external assets.</p>
+      </div>
+      <button type="button" class="dossier-btn" onclick="openModal(4)">
+        <span>CLICK TO EXPLORE</span>
+        <span class="plus">[ + ]</span>
+      </button>
+    </div>
+    <div class="project-showcase-plate" onclick="openModal(4)" data-cursor aria-label="Click to explore Dual Deck">
+      <div class="plate-fr">
+        <img class="plate-img" src="shots/duel_home.png" alt="Dual Deck Visual Showcase" loading="lazy">
+        <span class="card-ar"><svg viewBox="0 0 14 14" fill="none"><path d="M3 11 11 3M5 3h6v6" stroke="#dfe7e0" stroke-width="1.3"/></svg></span>
+        <i class="glow glow--flame" style="--gx:70%; --gy:45%; --gr:22%; --gt:3.8s; --gt2:5.6s; --gc1:rgba(255,138,104,0.55); --gc2:rgba(208,54,36,0.25)"></i>
+        <div class="plate-overlay">
+          <div class="plate-tag"><span class="jp">GAME</span><b>DUAL DECK</b></div>
+          <span class="plate-pill">CLICK TO EXPLORE [ + ]</span>
+        </div>
+      </div>
+      <div class="plate-meta">
+        <span>05 / 06 — TACTICAL CARD BATTLER</span>
+        <span class="plate-view-hint">CLICK TO EXPLORE ↗</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stage 7: ARTIFACT 06 — Desktop Buddy -->
   <section class="scene-layer flank-left" id="sec7">
     <div class="fg" data-fg="sec7" aria-hidden="true">
-      <span class="fg-el fg-ruins" data-fg-in="left">
-        <img crossorigin="anonymous" src="secret-pathways-assets/foreground/png/shrine-ruins.webp" alt="" width="1536" height="1001" loading="lazy" decoding="async">
+      <span class="fg-el fg-wall" data-fg-in="right">
+        <img crossorigin="anonymous" src="secret-pathways-assets/foreground/png/temple-wall.webp" alt="" width="1536" height="884" loading="lazy" decoding="async">
       </span>
-      <span class="fg-el fg-pine" data-fg-in="right">
-        <img crossorigin="anonymous" src="secret-pathways-assets/foreground/png/pine-tree.webp" alt="" width="1024" height="1438" loading="lazy" decoding="async">
+      <span class="fg-el fg-lantern" data-fg-in="right">
+        <img crossorigin="anonymous" src="secret-pathways-assets/foreground/png/stone-lantern.webp" alt="" width="1024" height="1499" loading="lazy" decoding="async">
       </span>
     </div>
     <div class="work-flank">
@@ -3315,42 +3317,42 @@ ${modalCss}
         <span class="dot"></span>
         <span>SELECTED WORK // 06 OF 06</span>
         <span class="rule"></span>
-        <span class="kanji-marker">CLOUD</span>
+        <span class="kanji-marker">DESKTOP APP</span>
       </div>
-      <h2 class="monumental-heading">PERSONAL CLOUD</h2>
-      <p class="editorial-sub">Self-hosted zero-knowledge encrypted vault with client-side chunking, peer-to-peer sync, and background differential versioning.</p>
+      <h2 class="monumental-heading">DESKTOP BUDDY</h2>
+      <p class="editorial-sub">Autonomous desktop companion with visual screen perception, idle behavior trees, multi-emotion states, and transparent overlay rendering.</p>
       <div class="work-specs">
-        <span>26GB STORAGE</span>
-        <span>9MB CHUNKED UPLOADS</span>
-        <span>SHA-256 INTEGRITY</span>
-        <span>PRIVATE LOCK</span>
+        <span>SCREEN VISION</span>
+        <span>5 LANGUAGES</span>
+        <span>TRANSPARENT HUD</span>
+        <span>100% OFFLINE</span>
       </div>
       <div class="learned-note">
         <span class="learned-label">WHAT I LEARNED</span>
-        <p>Backend strengthening — proxies, packet-level data handling, and understanding how the cloud actually works.</p>
+        <p>Learned how AI models are trained — especially with datasets and voice.</p>
       </div>
       <div class="decision-note">
         <span class="mini-label">DECISION</span>
-        <p>Chunk and encrypt client-side before anything leaves the device.</p>
+        <p>Keep it fully offline and private on the desktop.</p>
       </div>
       <button type="button" class="dossier-btn" onclick="openModal(5)">
-        <span>EXPLORE DOSSIER</span>
+        <span>CLICK TO EXPLORE</span>
         <span class="plus">[ + ]</span>
       </button>
     </div>
-    <div class="project-showcase-plate" onclick="openModal(5)" data-cursor aria-label="Explore Personal Cloud Dossier">
+    <div class="project-showcase-plate" onclick="openModal(5)" data-cursor aria-label="Click to explore Desktop Buddy">
       <div class="plate-fr">
-        <img class="plate-img" src="secret-pathways-assets/generated/kage-moonwater.webp" alt="Personal Cloud Visual Showcase" loading="lazy">
+        <img class="plate-img" src="shots/buddy_hub_new.png" alt="Desktop Buddy Master Hub Showcase" loading="lazy">
         <span class="card-ar"><svg viewBox="0 0 14 14" fill="none"><path d="M3 11 11 3M5 3h6v6" stroke="#dfe7e0" stroke-width="1.3"/></svg></span>
-        <i class="glow" style="--gx:45%; --gy:25%; --gr:24%; --gt:7.2s; --gt2:10.5s; --gc1:rgba(255,138,104,0.52); --gc2:rgba(208,54,36,0.24)"></i>
+        <i class="glow glow--flame" style="--gx:32%; --gy:28%; --gr:20%; --gt:5.8s; --gt2:8.2s; --gc1:rgba(255,160,110,0.52); --gc2:rgba(215,60,35,0.22)"></i>
         <div class="plate-overlay">
-          <div class="plate-tag"><span class="jp">CLOUD</span><b>PERSONAL CLOUD</b></div>
-          <span class="plate-pill">EXPLORE DOSSIER [ + ]</span>
+          <div class="plate-tag"><span class="jp">DESKTOP APP</span><b>DESKTOP BUDDY</b></div>
+          <span class="plate-pill">CLICK TO EXPLORE [ + ]</span>
         </div>
       </div>
       <div class="plate-meta">
-        <span>06 / 06 — ZERO-KNOWLEDGE ENCRYPTED VAULT</span>
-        <span class="plate-view-hint">OPEN DOSSIER ↗</span>
+        <span>06 / 06 — AUTONOMOUS DESKTOP COMPANION</span>
+        <span class="plate-view-hint">CLICK TO EXPLORE ↗</span>
       </div>
     </div>
   </section>
@@ -3423,15 +3425,10 @@ ${modalCss}
         <span class="dot"></span>
         <span>CONTACT</span>
         <span class="rule"></span>
-        <span class="kanji-marker">CONTACT</span>
+        <span class="kanji-marker">IIT MADRAS // CERTIFICATE</span>
       </div>
-      <h2 class="monumental-heading sanctum-heading bebas-display"><span>LET'S BUILD</span><br><span>SOMETHING<span class="dot-red">.</span></span></h2>
-      <p class="editorial-sub">Framed, hung, and finished. AI tutors, animation engines, game compilers — open for the next commission.</p>
-      <div class="next-step">
-        <span class="mini-label">NEXT STEP</span>
-        <p>Have something in mind? Email me directly — or open any dossier to see how I work.</p>
-        <span class="placeholder-inline">[ADD: AVAILABILITY — OPEN TO FULL-TIME / FREELANCE / COLLABS]</span>
-      </div>
+      <h2 class="monumental-heading sanctum-heading bebas-display">LET'S BUILD SOMETHING<span class="dot-red">.</span></h2>
+      <p class="editorial-sub">Framed, hung, and finished. AI debuggers, vision systems, animation engines &amp; study platforms.</p>
       <div class="contact-links">
         <a href="https://mail.google.com/mail/?view=cm&fs=1&to=subadeepankgm@gmail.com&su=Hello%20Subadeepan&body=I%20visited%20your%20website%20and..." target="_blank" rel="noopener" onclick="if (typeof copyInquiryContact === 'function') copyInquiryContact('subadeepankgm@gmail.com', 'EMAIL COPIED // OPENING GMAIL')" class="contact-link" data-cursor aria-label="01 // Mail">
           <span class="link-num">01 //</span>
@@ -3462,12 +3459,7 @@ ${modalCss}
           <span class="link-label">INSTAGRAM</span>
           <span class="link-arrow">↗</span>
         </a>
-        <span class="contact-sep" aria-hidden="true"></span>
-        <!-- TODO: replace this placeholder with a real résumé URL and label -->
-        <span class="contact-link placeholder" aria-label="05 // Résumé — add link">
-          <span class="link-num">05 //</span>
-          <span class="link-label">RÉSUMÉ — ADD LINK</span>
-        </span>
+      </div>
     </div>
   </section>
 
@@ -3521,12 +3513,12 @@ ${modalCss}
 
 <!-- Bottom Horizontal Stepper for Work Stages -->
 <div id="workStepper">
-  <button type="button" class="step-dot" onclick="jumpTo(2)">01 VI3ION</button>
-  <button type="button" class="step-dot" onclick="jumpTo(3)">02 MANIM-TS</button>
-  <button type="button" class="step-dot" onclick="jumpTo(4)">03 DUEL DECK</button>
-  <button type="button" class="step-dot" onclick="jumpTo(5)">04 BUDDY</button>
-  <button type="button" class="step-dot" onclick="jumpTo(6)">05 IGRADEIFY</button>
-  <button type="button" class="step-dot" onclick="jumpTo(7)">06 VAULT</button>
+  <button type="button" class="step-dot" onclick="jumpTo(2)">01 PLUTO</button>
+  <button type="button" class="step-dot" onclick="jumpTo(3)">02 VI3ION</button>
+  <button type="button" class="step-dot" onclick="jumpTo(4)">03 IGRADEIFY</button>
+  <button type="button" class="step-dot" onclick="jumpTo(5)">04 MANIM-TS</button>
+  <button type="button" class="step-dot" onclick="jumpTo(6)">05 DUAL DECK</button>
+  <button type="button" class="step-dot" onclick="jumpTo(7)">06 BUDDY</button>
 </div>
 
 <!-- Bottom Scrubber HUD -->
@@ -3577,7 +3569,7 @@ ${modalCss}
       </div>
       <div class="hotkey-row">
         <span class="hotkey-key">[ SPACE / ENTER ]</span>
-        <span class="hotkey-desc">EXPLORE DOSSIER</span>
+        <span class="hotkey-desc">CLICK TO EXPLORE</span>
       </div>
       <div class="hotkey-row">
         <span class="hotkey-key">[ ← / → ]</span>
@@ -7566,7 +7558,7 @@ ${modalHtml}
     { p: new THREE.Vector3(-3.5, 3.8, -54.0), t: new THREE.Vector3(-8.0, 4.8, -64.0) }, // 6: framing House 4 Castle Keep (x = -8.0, z = -64) on the left
     { p: new THREE.Vector3( 2.5, 3.0, -68.0), t: new THREE.Vector3( 7.0, 3.2, -76.0) }, // 7: framing House 5 Imperial Vault (x = 7.0, z = -76) on the right
     { p: new THREE.Vector3(-1.0, 4.5, -78.0), t: new THREE.Vector3( 0.0, 4.2, -96.0) }, // 8: mountain summit overlook
-    { p: new THREE.Vector3( 0.0, 3.05,-121.0), t: new THREE.Vector3( 0.0, 3.30,-128.2) }  // 9: inner sanctum (interior wall + certificate)
+    { p: new THREE.Vector3( 0.0, 3.00,-118.8), t: new THREE.Vector3( 0.0, 2.55,-128.2) }  // 9: inner sanctum (interior wall + certificate)
   ];
 
   const camPosSpline = new THREE.CatmullRomCurve3(
@@ -7589,12 +7581,12 @@ ${modalHtml}
   const SCENE_NAMES = [
     'HOME',
     'ABOUT',
+    'PLUTO',
     'VI3ION',
-    'MANIM-TS',
-    'DUEL DECK',
-    'DESKTOP BUDDY',
     'IGRADEIFY',
-    'PERSONAL CLOUD',
+    'MANIM-TS',
+    'DUAL DECK',
+    'DESKTOP BUDDY',
     'PROCESS',
     'CONTACT'
   ];
@@ -7602,12 +7594,12 @@ ${modalHtml}
   const KANJI_WATERMARKS = [
     'PORTFOLIO',
     'ABOUT',
+    'AI DEBUGGER',
     'AI VISION',
+    'EDUCATION',
     'ANIMATION',
     'GAME',
     'DESKTOP',
-    'EDUCATION',
-    'CLOUD',
     'PROCESS',
     'CONTACT'
   ];
@@ -7616,12 +7608,12 @@ ${modalHtml}
   const CHAPTER_TITLES = [
     'SUBADEEPAN — Home',
     'SUBADEEPAN — About',
+    'SUBADEEPAN — Pluto',
     'SUBADEEPAN — VI3ION',
+    'SUBADEEPAN — iGradeify',
     'SUBADEEPAN — manim-ts',
-    'SUBADEEPAN — Duel Deck',
+    'SUBADEEPAN — Dual Deck',
     'SUBADEEPAN — Desktop Buddy',
-    'SUBADEEPAN — Greate Engine',
-    'SUBADEEPAN — Personal Cloud',
     'SUBADEEPAN — Process',
     'SUBADEEPAN — Contact'
   ];
@@ -7873,15 +7865,15 @@ ${modalHtml}
     // Non-linear response: gentle trackpad movement crawls (smooth, precise),
     // while a deliberate wheel notch or hard flick still travels quickly.
     const absDy = Math.abs(dy);
-    const speed = 0.00045 + 0.00075 * Math.min(1, absDy / 200);
+    const speed = 0.0014 + 0.0016 * Math.min(1, absDy / 180);
     const delta = dy * speed;
 
     // Rapid input means the user is deliberately scrolling far; slow input
     // keeps a tight queue so nothing coasts after the fingers stop.
     const nowMs = performance.now();
-    const rapid = lastWheelTime > 0 && (nowMs - lastWheelTime) < 70;
+    const rapid = lastWheelTime > 0 && (nowMs - lastWheelTime) < 90;
     lastWheelTime = nowMs;
-    const limit = rapid ? 0.45 : 0.24;
+    const limit = rapid ? 1.4 : 0.75;
     targetProgress = Math.max(currentProgress - limit,
                        Math.min(currentProgress + limit, targetProgress + delta));
     targetProgress = Math.max(0, Math.min(9, targetProgress));
@@ -8778,7 +8770,6 @@ ${modalHtml}
         const nextKanji = KANJI_WATERMARKS[primaryStage] || 'PORTFOLIO';
         kanjiWm.textContent = nextKanji;
         kanjiWm.classList.remove('ink-breath', 'kanji-breath');
-        void kanjiWm.offsetWidth;
         kanjiWm.classList.add('ink-breath', 'kanji-breath');
         if (primaryStage === 2 || primaryStage === 4 || primaryStage === 6) {
           kanjiWm.classList.add('flank-left');
@@ -8835,7 +8826,7 @@ ${modalHtml}
         // Houses span ~62 units; 90 keeps the whole avenue in view at the
         // entrance but drops houses well behind the camera as you travel.
         const dz = h.position.z - camZ;
-        h.visible = dz < 14 && Math.abs(dz) < 90;
+        h.visible = dz < 12 && Math.abs(dz) < 62;
         if (h.visible) visibleHouses.push(h);
       }
       if (SANCTUM.group) SANCTUM.group.visible = camZ < -96;
@@ -8958,7 +8949,7 @@ ${modalHtml}
       const avgMs = frameAccum / frameCount;
       frameAccum = 0;
       frameCount = 0;
-      const cap = Math.min(window.devicePixelRatio || 1, window.innerWidth < 900 ? 1.2 : 1.5);
+      const cap = Math.min(window.devicePixelRatio || 1, window.innerWidth < 900 ? 1.1 : 1.25);
       let target = currentPixelRatio;
       if (avgMs > 24 && target > 0.85) target = Math.max(0.85, target - 0.1);
       else if (avgMs < 16 && target < cap) target = Math.min(cap, target + 0.05);
@@ -10040,11 +10031,17 @@ function paint() {
   if (slide === p.slides.length - 1) {
     if (p.cta) {
       const ctaLabel = p.cta.label || p.cta.text || 'Explore Project';
-      mCta.textContent = ctaLabel.includes('→') || ctaLabel.includes('↗') ? ctaLabel : (ctaLabel + ' ↗');
-      mCta.classList.add('show');
-      mCta.classList.remove('ghost');
       const ctaUrl = p.cta.href || p.cta.url;
-      mCta.onclick = () => window.open(ctaUrl, '_blank', 'noopener');
+      if (p.cta.comingSoon || !ctaUrl) {
+        mCta.textContent = ctaLabel;
+        mCta.classList.add('show', 'ghost');
+        mCta.onclick = null;
+      } else {
+        mCta.textContent = ctaLabel.includes('→') || ctaLabel.includes('↗') ? ctaLabel : (ctaLabel + ' ↗');
+        mCta.classList.add('show');
+        mCta.classList.remove('ghost');
+        mCta.onclick = () => window.open(ctaUrl, '_blank', 'noopener');
+      }
     } else {
       mCta.textContent = 'END OF ARTIFACT DOSSIER';
       mCta.classList.add('show', 'ghost');
