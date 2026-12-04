@@ -100,11 +100,11 @@ const PROJECTS = [
   {
     "id": "vi3ion",
     "name": "VI3ION",
-    "sub": "Gives your blind AI models their eyes — local OCR coordinates, layout geometry, per-element colour measurement, and version diffing. 100% private, no cloud, zero images leave your machine.",
+    "sub": "Gives blind AI agents local eyes — precise OCR coordinates, layout geometry, per-element colour & WCAG contrast measurement, claim verification, and version diffing. 100% local CPU execution, zero cloud reliance.",
     "tags": [
       "EYES FOR AI AGENTS",
-      "LOCAL OCR & GEOMETRY",
-      "MCP SERVER",
+      "96.9% BRIEF FIDELITY",
+      "11-TOOL MCP SERVER",
       "PYPI & NPM PACKAGE"
     ],
     "badge": [
@@ -119,26 +119,62 @@ const PROJECTS = [
       {
         "feature": "Local Vision & Spatial Grounding for AI",
         "tech": "Model Context Protocol · RapidOCR · CIELAB Colour Palette · Geometry & Layout Engine",
-        "desc": "AI models cannot see — they read text. Paste a screenshot into Claude Code, Cursor, or OpenCode and most agents guess what it shows. VI3ION analyzes images locally and hands agents precise measurements: what the text says, exact pixel bounding boxes, true colour hexes, contrast ratios, and alignment proofs.",
+        "desc": "AI models cannot see — they read text. Paste a screenshot into Claude Code, Cursor, or OpenCode and most agents guess what it shows. VI3ION analyzes images locally on your CPU and hands agents exact measurements: text bounding boxes, true hex colours, WCAG contrast ratios, and spatial alignment proofs.",
         "specs": [
-          "<b>No Cloud, Zero API Keys:</b> 100% local execution via ONNX / OpenCV. No images or prompt tokens ever leave your machine.",
-          "<b>Standard MCP Interface:</b> 11 high-precision tools over stdio for Claude Code, Cursor, Windsurf, Zed, and OpenCode.",
-          "<b>Exact Coordinates & Layout:</b> Extracts text rows, columns, alignment relationships, and bounding box coordinates in original pixels.",
-          "<b>Per-Element Colour & Contrast:</b> Measures exact foreground ink and background hex values with WCAG-compliant contrast computation."
+          "<b>No Cloud, Zero API Keys:</b> 100% local execution via ONNX / OpenCV. Private images never leave your machine unless you explicitly opt into a remote provider.",
+          "<b>Auditable Evidence Boundaries:</b> Every observation is tagged as <i>observed</i> (from pixels), <i>inferred</i>, or <i>unknown</i> — never silently guessing object names.",
+          "<b>Exact Coordinates & Layout:</b> Extracts every word's pixel bounding box, band/column region, and composition breakdown.",
+          "<b>Per-Element Colour & Contrast:</b> Measures foreground ink and background hex values with exact WCAG contrast ratios."
         ],
         "art": "<div class=\"shot realshot\"><div class=\"bar\"><i></i><i></i><i></i></div>\n        <img src=\"shots/vi3ion_evidence_ui.png\" alt=\"VI3ION evidence table: OCR text, shapes, relations and colours with pixel bounding boxes and confidence\" loading=\"lazy\">\n        <img src=\"shots/vi3ion_viewer_ui.png\" alt=\"VI3ION viewer running locally over a real UI with OCR text boxes and shape outlines drawn on the image\" loading=\"lazy\">\n        <div class=\"shotcap\">● REAL VI3ION RUN — OCR + SHAPE EVIDENCE FROM THE LIVE LOCAL ENGINE</div></div>"
       },
       {
-        "feature": "Published PyPI Package & OpenCode Plugin",
-        "tech": "pip install vi3ion · npm i -D @subadeepan_y/vi3ion-opencode · Multi-Agent Adapters",
-        "desc": "Distributed as an official package on PyPI and an extensible companion plugin on npm. Features self-healing CLI diagnostics (vi3ion doctor), local LLM runtime detection, and multi-version visual screen diffing.",
+        "feature": "96.9% Measured Brief Fidelity on Modest Hardware",
+        "tech": "CPU-Only Pipeline · ~5s on 1919×949 · Reproducible `vi3ion score --all`",
+        "desc": "Built for laptops without GPUs or 8 GB RAM machines that cannot run heavy vision LLMs. VI3ION distills an entire screenshot into a compact, auditable text brief in a few hundred tokens so any text-only model can reason accurately.",
         "specs": [
-          "<b>Instant Install:</b> One command pip install vi3ion sets up the stdio MCP server for immediate agent consumption.",
-          "<b>Multi-Version Visual Diffing:</b> Remembers previous screenshots to tell agents exactly what changed in text, layout, and pixel diffs.",
-          "<b>Model Agnostic:</b> Works with both proprietary models and local LLMs (Ollama, llama.cpp, LM Studio, vLLM).",
-          "<b>Active Ecosystem:</b> Shipped with comprehensive agent rules, semantic plugins, and automated CI test suites."
+          "<b>96.9% Average Brief Fidelity:</b> Benchmarked against hand-transcribed ground-truth fixtures via <code>vi3ion score --all</code>.",
+          "<b>100% Confident Text Precision:</b> Every quoted string in the brief matches real pixels, with 99.4% region placement accuracy.",
+          "<b>96.4% Text Recall & 100% Structure:</b> Reliable composition lines, colour maps, shape sentences, and explicit honesty notes.",
+          "<b>Zero-GPU Friendly:</b> Runs in ~5 seconds on a full 1919×949 desktop screenshot using CPU-only inference."
         ],
-        "art": "<div class=\"shot realshot\"><div class=\"bar\"><i></i><i></i><i></i></div>\n        <img src=\"shots/vi3ion_workspace.png\" alt=\"VI3ION workspace with the local image store and engine status\" loading=\"lazy\">\n        <div class=\"kv\"><span>📦 PyPI Package</span><b>vi3ion · v0.1.x</b></div>' +\n        '<div class=\"kv\"><span>📦 NPM Package</span><b>@subadeepan_y/vi3ion-opencode</b></div>' +\n        '<div class=\"kv\"><span>⚡ Protocol</span><b>Model Context Protocol (MCP)</b></div>' +\n        '<div class=\"kv\"><span>🔒 Privacy</span><b>100% Local · Loopback Bound</b></div>' +\n        '<div class=\"tagrow\" style=\"justify-content:center;margin-top:14px\"><span class=\"stag\">PyPI</span><span class=\"stag\">NPM</span><span class=\"stag\">Claude Code</span><span class=\"stag\">Cursor</span><span class=\"stag\">OpenCode</span></div>' +\n        '<div class=\"shotcap\">● LOCAL IMAGE STORE — EVERY SCREENSHOT STAYS ON YOUR OWN MACHINE</div></div>"
+        "art": "<div class=\"shot\"><div class=\"bar\"><i></i><i></i><i></i></div>\n        <div class=\"kv\"><span>🎯 Brief Fidelity (5 Fixtures)</span><b>96.9% Average</b></div>\n        <div class=\"kv\"><span>✓ Text Precision</span><b>100.0%</b></div>\n        <div class=\"kv\"><span>📐 Region Accuracy</span><b>99.4%</b></div>\n        <div class=\"kv\"><span>🧩 Structure &amp; Composition</span><b>100.0%</b></div>\n        <div class=\"kv\"><span>⚡ Clean Dialog Score</span><b>100.0%</b></div>\n        <div class=\"tagrow\" style=\"justify-content:center;margin-top:12px\"><span class=\"stag\">CPU-Only</span><span class=\"stag\">8GB RAM Ready</span><span class=\"stag\">Reproducible Benchmarks</span></div>\n        <div class=\"shotcap\">● MEASURED BENCHMARKS — REPRODUCIBLE VIA VI3ION SCORE --ALL</div></div>"
+      },
+      {
+        "feature": "Published PyPI Package, OpenCode Plugin & 11 MCP Tools",
+        "tech": "pip install vi3ion · npm i -D @subadeepan_y/vi3ion-opencode · Stdio MCP",
+        "desc": "Ships as an official PyPI package (`vi3ion`) and companion npm plugin (`@subadeepan_y/vi3ion-opencode`) that automatically measures attached images and re-binds when switching models mid-chat.",
+        "specs": [
+          "<b>1-Minute Install:</b> Run <code>pip install vi3ion</code> and add <code>vi3ion-mcp</code> to your MCP config for instant stdio tool access.",
+          "<b>Works With Every Major Agent:</b> Supports Claude Code, Cursor, Windsurf, Continue, Zed, Antigravity, Quoder, and OpenCode.",
+          "<b>Empowers Local Text-Only LLMs:</b> Gives eyes to Ollama, llama.cpp, LM Studio, vLLM, Unsloth, and SGLang models — and acts as a second opinion for vision models.",
+          "<b>Shipped Agent Skill:</b> Run <code>vi3ion skill --out AGENTS.md</code> to drop clear tool-usage rules into any workspace."
+        ],
+        "art": "<div class=\"shot realshot\"><div class=\"bar\"><i></i><i></i><i></i></div>\n        <img src=\"shots/vi3ion_workspace.png\" alt=\"VI3ION workspace with the local image store and engine status\" loading=\"lazy\">\n        <div class=\"kv\"><span>📦 PyPI Package</span><b>vi3ion · Apache-2.0</b></div>\n        <div class=\"kv\"><span>📦 NPM Plugin</span><b>@subadeepan_y/vi3ion-opencode</b></div>\n        <div class=\"kv\"><span>⚡ Protocol</span><b>11 Stdio MCP Tools</b></div>\n        <div class=\"kv\"><span>🔒 Privacy</span><b>100% Local · Loopback Bound</b></div>\n        <div class=\"tagrow\" style=\"justify-content:center;margin-top:14px\"><span class=\"stag\">Claude Code</span><span class=\"stag\">Cursor</span><span class=\"stag\">OpenCode</span><span class=\"stag\">Ollama</span><span class=\"stag\">Antigravity</span></div>\n        <div class=\"shotcap\">● LOCAL IMAGE STORE — EVERY SCREENSHOT STAYS ON YOUR OWN MACHINE</div></div>"
+      },
+      {
+        "feature": "Claim Verification, Version Diffing & Source Cross-Check",
+        "tech": "Verified / Contradicted / Inconclusive Verdicts · State Diffs · Code Cross-Check",
+        "desc": "Instead of guessing whether a UI fix worked, agents ask VI3ION to verify spatial claims with hard pixel math and diff consecutive screenshots of the same screen.",
+        "specs": [
+          "<b>Checks, Not Guesses:</b> Ask <i>\"are Save and Cancel aligned?\"</i> and receive a <code>verified</code>, <code>contradicted</code>, or <code>inconclusive</code> verdict with pixel coordinates.",
+          "<b>Memory of Versions:</b> Remembers every image seen in the local store and computes exact text, layout, and pixel diffs between two UI states.",
+          "<b>Source-Code Cross-Checking:</b> Uncertain OCR readings can be cross-checked directly against your repository's own source code.",
+          "<b>Built-In React Dev Dashboard:</b> Optional local dashboard for inspecting evidence tables, bounding boxes, and colour maps."
+        ],
+        "art": "<div class=\"shot\"><div class=\"bar\"><i></i><i></i><i></i></div>\n        <div class=\"flow\">\n          <div class=\"fnode\"><b>Ingestion</b><small>Local Image Store</small></div><div class=\"farr\">→</div>\n          <div class=\"fnode\"><b>Pixels &amp; OCR</b><small>RapidOCR + CIELAB</small></div><div class=\"farr\">→</div>\n          <div class=\"fnode\"><b>Geometry</b><small>Boxes &amp; Relations</small></div><div class=\"farr\">→</div>\n          <div class=\"fnode\"><b>Verdict</b><small>Proof &amp; Text Brief</small></div>\n        </div>\n        <div class=\"kv\" style=\"margin-top:12px\"><span>🔍 Spatial Claim</span><b>Save @[373,619,421,640] vs Cancel @[557,617,620,640]</b></div>\n        <div class=\"kv\"><span>✅ Verdict</span><b>VERIFIED · Baseline aligned within 2px</b></div>\n        <div class=\"shotcap\">● 7-STAGE PERCEPTION PIPELINE — PURE COMPUTATION, ZERO GUESSWORK</div></div>"
+      },
+      {
+        "feature": "Layout Blueprints & Self-Healing Diagnostics CLI",
+        "tech": "vi3ion blueprint · vi3ion doctor · vi3ion mcp-check · vi3ion local",
+        "desc": "Includes a full CLI toolkit for extracting proportional layout blueprints from images, detecting local LLM runtimes, and verifying OCR/MCP health in seconds.",
+        "specs": [
+          "<b>Proportional Blueprint Extraction:</b> <code>vi3ion blueprint</code> outputs canvas size, background hex, and every shape's position, size, and colour as percentages.",
+          "<b>Self-Healing Diagnostics:</b> <code>vi3ion doctor</code> and <code>vi3ion mcp-check</code> verify ONNX/OCR readiness and stdio MCP tool registration.",
+          "<b>Local Runtime Discovery:</b> <code>vi3ion local</code> inspects running local LLM servers and recommends the best vision-assist configuration.",
+          "<b>Safe Opt-In Updates:</b> <code>vi3ion version</code> checks PyPI/npm without ever modifying your environment silently."
+        ],
+        "art": "<div class=\"shot\"><div class=\"bar\"><i></i><i></i><i></i></div>\n        <div class=\"kv\"><span>🩺 vi3ion doctor</span><b>Engine &amp; RapidOCR readiness check</b></div>\n        <div class=\"kv\"><span>🔌 vi3ion mcp-check</span><b>Verifies 11-tool stdio MCP server</b></div>\n        <div class=\"kv\"><span>📐 vi3ion blueprint</span><b>Extracts % layout &amp; colour recipe</b></div>\n        <div class=\"kv\"><span>🤖 vi3ion local</span><b>Detects Ollama / llama.cpp / LM Studio</b></div>\n        <div class=\"shotcap\">● COMPLETE CLI TOOLKIT — PYTHON CORE + NODE ADAPTERS</div></div>"
       }
     ]
   },
