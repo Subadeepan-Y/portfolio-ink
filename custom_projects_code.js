@@ -14,8 +14,8 @@ const PROJECTS = [
       "dev"
     ],
     "cta": {
-      "label": "Coming soon on GitHub",
-      "comingSoon": true
+      "label": "View Pluto on GitHub →",
+      "href": "https://github.com/Subadeepan-Y/Pluto"
     },
     "slides": [
       {

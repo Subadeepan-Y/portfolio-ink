@@ -1417,6 +1417,15 @@ body.blood-moon-active #filmGrain {
 .decision-note .mini-label {
   color: #d4af37;
 }
+.repo-inline {
+  color: #d4af37;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  pointer-events: auto;
+}
+.repo-inline:hover {
+  color: #ffe699;
+}
 .next-step {
   max-width: 620px;
   margin: 0 auto 6px;
@@ -2235,11 +2244,15 @@ body.blood-moon-active #filmGrain {
     flex-direction: column !important;
     align-items: center !important;
     text-align: left !important;
-    justify-content: center !important;
+    justify-content: flex-start !important;
     padding: 72px 24px 84px 24px !important;
     gap: 18px !important;
     overflow-y: auto !important;
     max-height: 100vh !important;
+    max-height: 100dvh !important;
+    overscroll-behavior: contain;
+    -webkit-overflow-scrolling: touch;
+    touch-action: pan-y;
     box-sizing: border-box !important;
   }
   .scene-layer.flank-right .work-flank, .scene-layer.flank-left .work-flank {
@@ -2291,12 +2304,25 @@ body.blood-moon-active #filmGrain {
   #sec1 .monumental-heading { font-size: clamp(1.7rem, 7vw, 2.4rem) !important; }
   #sec1 .maker-grid { gap: 12px; }
   #sec1 .maker-col p { font-size: 11px; line-height: 1.45; }
+  /* Contact is taller than a phone screen: make it a real scroll area */
+  #sec8 {
+    overflow-y: auto !important;
+    max-height: 100vh !important;
+    max-height: 100dvh !important;
+    padding: 72px 24px 84px !important;
+    justify-content: flex-start !important;
+    box-sizing: border-box !important;
+    touch-action: pan-y;
+    overscroll-behavior: contain;
+    -webkit-overflow-scrolling: touch;
+  }
   .maker-grid {
     grid-template-columns: 1fr;
     gap: 18px;
     padding-top: 18px;
     max-height: 54vh;
     overflow-y: auto;
+    touch-action: pan-y;
     scrollbar-width: none;
     -webkit-overflow-scrolling: touch;
   }
@@ -2639,12 +2665,16 @@ ${modalCss}
   position: fixed;
   inset: 0;
   z-index: 11000;
+  pointer-events: auto;
   background: rgba(4, 5, 7, 0.88);
   backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
-  align-items: center;
+  align-items: flex-start;
   justify-content: center;
   padding: 24px;
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+  touch-action: pan-y;
   opacity: 0;
   visibility: hidden;
   transition: opacity 0.35s ease, visibility 0.35s ease;
@@ -2665,6 +2695,8 @@ ${modalCss}
 
 .mobile-guide-card {
   position: relative;
+  margin: auto;
+  flex-shrink: 0;
   background: linear-gradient(165deg, rgba(24, 20, 16, 0.96), rgba(12, 10, 8, 0.98));
   border: 1px solid rgba(212, 175, 55, 0.45);
   box-shadow: 0 20px 60px rgba(0, 0, 0, 0.92), 0 0 32px rgba(212, 175, 55, 0.18);
@@ -2680,10 +2712,11 @@ ${modalCss}
 
 .mobile-guide-close {
   position: absolute;
-  top: 14px;
-  right: 14px;
-  width: 34px;
-  height: 34px;
+  top: 10px;
+  right: 10px;
+  width: 44px;
+  height: 44px;
+  z-index: 2;
   border-radius: 50%;
   background: rgba(255, 255, 255, 0.08);
   border: 1px solid rgba(255, 255, 255, 0.16);
@@ -2875,6 +2908,24 @@ ${modalCss}
   font-size: 14px;
 }
 
+/* Short phones (and landscape): keep the guide fully reachable without scrolling */
+@media (max-height: 720px) {
+  .mobile-swipe-guide { padding: 12px; }
+  .mobile-guide-card { padding: 22px 18px 16px; }
+  .mobile-guide-hanko { width: 28px; height: 28px; font-size: 15px; margin-bottom: 8px; }
+  .mobile-guide-title { font-size: 20px; }
+  .mobile-guide-sub { font-size: 8.5px; margin-bottom: 12px; }
+  .swipe-animation-container { width: 92px; height: 92px; margin-bottom: 10px; }
+  .phone-frame { width: 58px; height: 92px; }
+  .swipe-instructions { gap: 8px; margin-bottom: 12px; }
+  .swipe-step { font-size: 11px; gap: 8px; }
+  .mobile-guide-ack-btn { padding: 10px 14px; }
+}
+@media (max-height: 520px) {
+  .swipe-animation-container { display: none; }
+  .mobile-guide-sub { margin-bottom: 8px; }
+}
+
 </style>
 </head>
 <body>
@@ -3058,7 +3109,7 @@ ${modalCss}
       </div>
       <div class="decision-note">
         <span class="mini-label">STATUS</span>
-        <p>In active development — coming soon on GitHub.</p>
+        <p>In active development. Source on GitHub: <a class="repo-inline" href="https://github.com/Subadeepan-Y/Pluto" target="_blank" rel="noopener">Subadeepan-Y/Pluto ↗</a></p>
       </div>
       <button type="button" class="dossier-btn" onclick="openModal(0)">
         <span>CLICK TO EXPLORE</span>
@@ -3465,7 +3516,7 @@ ${modalCss}
 
 
 <!-- ============ MOBILE SWIPE TUTORIAL POPUP ============ -->
-<div id="mobileSwipeGuide" class="mobile-swipe-guide" role="dialog" aria-modal="true" aria-label="Mobile Navigation Guide">
+<div id="mobileSwipeGuide" class="mobile-swipe-guide" role="dialog" aria-modal="true" aria-label="Mobile Navigation Guide" onclick="if (event.target === this) closeMobileSwipeGuide()">
   <div class="mobile-guide-card">
     <button type="button" class="mobile-guide-close" onclick="closeMobileSwipeGuide()" aria-label="Close Mobile Guide">✕</button>
     <div class="mobile-guide-hanko">SY</div>
@@ -7727,7 +7778,8 @@ ${modalHtml}
 
   function initMobileSwipeGuide() {
     if (!isMobileOnlyDevice()) return;
-    const hasSeenGuide = localStorage.getItem('kage_seen_swipe_guide');
+    let hasSeenGuide = null;
+    try { hasSeenGuide = localStorage.getItem('kage_seen_swipe_guide'); } catch (_) {}
     const guideEl = document.getElementById('mobileSwipeGuide');
     if (!hasSeenGuide && guideEl) {
       setTimeout(() => {
@@ -7740,7 +7792,7 @@ ${modalHtml}
     const guideEl = document.getElementById('mobileSwipeGuide');
     if (guideEl) {
       guideEl.classList.remove('show');
-      localStorage.setItem('kage_seen_swipe_guide', '1');
+      try { localStorage.setItem('kage_seen_swipe_guide', '1'); } catch (_) {}
       if (typeof playTactileClick === 'function') playTactileClick();
     }
   }
@@ -7886,6 +7938,21 @@ ${modalHtml}
   let isTouchDragging = false;
   let touchDragTimeout = null;
   let touchSwipeHandled = false;
+  let touchScrollEl = null;
+  let touchScrollStart = null;
+
+  // Nearest element under the finger that can actually scroll vertically.
+  // While it can still scroll in the gesture direction, the swipe belongs to
+  // the content (reading a long stage), not to house navigation.
+  function findScrollableAncestor(el) {
+    if (!el || el.nodeType !== 1) return null;
+    while (el && el !== document.body && el !== document.documentElement) {
+      const cs = getComputedStyle(el);
+      if (/(auto|scroll)/.test(cs.overflowY) && el.scrollHeight > el.clientHeight + 2) return el;
+      el = el.parentElement;
+    }
+    return null;
+  }
 
   window.addEventListener("touchstart", function (e) {
     if (e.touches.length > 0) {
@@ -7893,11 +7960,18 @@ ${modalHtml}
       touchStartY = e.touches[0].clientY;
       touchStartTime = Date.now();
     }
+    touchScrollEl = findScrollableAncestor(e.target);
+    touchScrollStart = touchScrollEl ? {
+      atTop: touchScrollEl.scrollTop <= 1,
+      atBottom: touchScrollEl.scrollTop + touchScrollEl.clientHeight >= touchScrollEl.scrollHeight - 1
+    } : null;
     isTouchDragging = false;
     touchSwipeHandled = false;
   }, { passive: true });
 
   window.addEventListener("touchmove", function (e) {
+    const guide = document.getElementById("mobileSwipeGuide");
+    if (guide && guide.classList.contains("show")) return;
     const modal = document.getElementById("modal");
     if (modal && modal.classList.contains("open")) return;
     const dossierModal = document.getElementById("dossierModal");
@@ -7907,6 +7981,14 @@ ${modalHtml}
       const distX = e.touches[0].clientX - touchStartX;
       if (Math.hypot(distX, distY) > 8) {
         isTouchDragging = true;
+      }
+      // If the gesture began inside scrollable content, it belongs to reading:
+      // only navigate when the content was already at the edge it's swiping
+      // past, never after scrolling to the edge mid-gesture.
+      if (touchScrollEl && touchScrollStart) {
+        const canScrollUp = !touchScrollStart.atBottom;
+        const canScrollDown = !touchScrollStart.atTop;
+        if ((distY < 0 && canScrollUp) || (distY > 0 && canScrollDown)) return;
       }
       if (!touchSwipeHandled && Math.abs(distY) > 42 && Math.abs(distY) > Math.abs(distX) * 1.2) {
         touchSwipeHandled = true;
