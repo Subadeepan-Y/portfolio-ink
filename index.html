@@ -7262,8 +7262,8 @@ body.blood-moon-active #filmGrain {
     SANCTUM.closedL = -SANCTUM.doorW / 2;   // hinge axes (leaf centres, not edges)
     SANCTUM.closedR = SANCTUM.doorW / 2;
     SANCTUM.openAngle = 1.95;               // ~112° inward swing
-    doorL.position.set(SANCTUM.closedL, SANCTUM.doorH / 2, zF + 0.16);
-    doorR.position.set(SANCTUM.closedR, SANCTUM.doorH / 2, zF + 0.16);
+    doorL.position.set(SANCTUM.closedL, SANCTUM.doorH / 2, zF + 0.24);
+    doorR.position.set(SANCTUM.closedR, SANCTUM.doorH / 2, zF + 0.24);
     g.add(doorL);
     g.add(doorR);
     SANCTUM.doorL = doorL;
@@ -8067,17 +8067,17 @@ body.blood-moon-active #filmGrain {
     lastWheelSign = sign;
 
     // Non-linear response: gentle trackpad movement crawls (smooth, precise),
-    // while a deliberate wheel notch or hard flick still travels quickly.
+    // while a deliberate wheel notch still travels at a readable pace.
     const absDy = Math.abs(dy);
-    const speed = 0.0014 + 0.0016 * Math.min(1, absDy / 180);
+    const speed = 0.0008 + 0.0010 * Math.min(1, absDy / 180);
     const delta = dy * speed;
 
-    // Rapid input means the user is deliberately scrolling far; slow input
-    // keeps a tight queue so nothing coasts after the fingers stop.
+    // Rapid input means the user is scrolling faster, but cap the burst so a
+    // flick can never skip a whole project before the camera has moved.
     const nowMs = performance.now();
     const rapid = lastWheelTime > 0 && (nowMs - lastWheelTime) < 90;
     lastWheelTime = nowMs;
-    const limit = rapid ? 1.4 : 0.75;
+    const limit = rapid ? 0.6 : 0.35;
     targetProgress = Math.max(currentProgress - limit,
                        Math.min(currentProgress + limit, targetProgress + delta));
     targetProgress = Math.max(0, Math.min(9, targetProgress));
@@ -8567,7 +8567,7 @@ body.blood-moon-active #filmGrain {
       if (Math.abs(d) < 0.0002) {
         currentProgress = targetProgress;
       } else {
-        currentProgress += d * (1 - Math.exp(-progressDt * 11));
+        currentProgress += d * (1 - Math.exp(-progressDt * 9));
       }
     }
     const diff = targetProgress - currentProgress;
@@ -9063,7 +9063,10 @@ body.blood-moon-active #filmGrain {
         h.visible = dz < 12 && Math.abs(dz) < 62;
         if (h.visible) visibleHouses.push(h);
       }
-      if (SANCTUM.group) SANCTUM.group.visible = camZ < -96;
+      // Keep the hall visible whenever its doorway can be seen from the
+      // approach. Hiding it until z < -96 left an empty doorway showing the
+      // podium wall behind it at stage 8 (camera ~z -78).
+      if (SANCTUM.group) SANCTUM.group.visible = camZ < -60;
       const shellHidden = camZ < -108;
       if (window.__shellHidden !== shellHidden) {
         window.__shellHidden = shellHidden;
