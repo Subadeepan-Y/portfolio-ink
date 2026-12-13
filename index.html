@@ -9063,10 +9063,10 @@ body.blood-moon-active #filmGrain {
         h.visible = dz < 12 && Math.abs(dz) < 62;
         if (h.visible) visibleHouses.push(h);
       }
-      // Keep the hall visible whenever its doorway can be seen from the
-      // approach. Hiding it until z < -96 left an empty doorway showing the
-      // podium wall behind it at stage 8 (camera ~z -78).
-      if (SANCTUM.group) SANCTUM.group.visible = camZ < -60;
+      // The hall sits inside the podium, so it is occluded everywhere except
+      // through its own doorway. Keep it visible at every distance: culling it
+      // left the doorway showing a flat wall ("dummy") from farther stages.
+      if (SANCTUM.group) SANCTUM.group.visible = true;
       const shellHidden = camZ < -108;
       if (window.__shellHidden !== shellHidden) {
         window.__shellHidden = shellHidden;
